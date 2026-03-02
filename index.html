@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>みえるおと - サポートページ</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+          "Hiragino Kaku Gothic ProN", sans-serif;
+        line-height: 1.8;
+        color: #333;
+        background: #fdf8f6;
+        padding: 20px;
+      }
+      .container {
+        max-width: 700px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 16px;
+        padding: 40px 32px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+      }
+      h1 {
+        font-size: 24px;
+        color: #ff8a7a;
+        margin-bottom: 4px;
+      }
+      .app-name {
+        font-size: 14px;
+        color: #999;
+        margin-bottom: 32px;
+      }
+      h2 {
+        font-size: 18px;
+        color: #444;
+        margin-top: 28px;
+        margin-bottom: 12px;
+        padding-bottom: 6px;
+        border-bottom: 2px solid #ffe8e4;
+      }
+      p {
+        margin-bottom: 14px;
+        font-size: 15px;
+      }
+      .feature-card {
+        background: #fff5f3;
+        border-radius: 12px;
+        padding: 16px 20px;
+        margin-bottom: 12px;
+      }
+      .feature-card h3 {
+        font-size: 15px;
+        color: #ff8a7a;
+        margin-bottom: 6px;
+      }
+      .feature-card p {
+        font-size: 14px;
+        margin-bottom: 0;
+      }
+      .faq-item {
+        margin-bottom: 20px;
+      }
+      .faq-item h3 {
+        font-size: 15px;
+        color: #444;
+        margin-bottom: 6px;
+      }
+      .faq-item h3::before {
+        content: "Q. ";
+        color: #ff8a7a;
+        font-weight: bold;
+      }
+      .faq-item p::before {
+        content: "A. ";
+        color: #6bb5e0;
+        font-weight: bold;
+      }
+      .contact-box {
+        background: #fff5f3;
+        border-radius: 12px;
+        padding: 20px 24px;
+        margin-top: 16px;
+        text-align: center;
+      }
+      .contact-box a {
+        color: #ff8a7a;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      .nav-link {
+        display: inline-block;
+        margin-top: 20px;
+        color: #ff8a7a;
+        text-decoration: none;
+        font-size: 14px;
+      }
+      .updated {
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid #eee;
+        font-size: 13px;
+        color: #999;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>サポートページ</h1>
+      <p class="app-name">みえるおと（MieruOto）</p>
+
+      <h2>アプリについて</h2>
+      <p>
+        「みえるおと」は、聴覚に障害をお持ちの方や音が聞き取りにくい環境にいる方のためのアクセシビリティアプリです。iPhoneのマイクで周囲の音をリアルタイムに検知し、視覚的な表示と振動で通知します。
+      </p>
+
+      <h2>主な機能</h2>
+
+      <div class="feature-card">
+        <h3>🔔 AI音声検知</h3>
+        <p>
+          AppleのSoundAnalysis技術を使用して、火災警報・インターホン・クラクション・サイレン・赤ちゃんの泣き声・電話の着信音・やかんの沸騰音・ノック音を自動で識別します。
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <h3>📳 振動通知</h3>
+        <p>
+          音の危険度に応じて異なるパターンで振動します。危険な音（火災警報など）は強い振動、注意が必要な音は中程度の振動でお知らせします。
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <h3>🎨 視覚的アラート</h3>
+        <p>
+          検知した音の種類と危険度を、色分けされた全画面アラートで分かりやすく表示します。
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <h3>📋 検知ログ</h3>
+        <p>
+          過去に検知した音の履歴を確認できます。いつ、どんな音が検知されたかを記録します。
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <h3>⚙️ カスタマイズ</h3>
+        <p>
+          検知する音の種類のON/OFF、検知感度の調整、振動の有無など、お好みに合わせて設定できます。
+        </p>
+      </div>
+
+      <h2>使い方</h2>
+      <p>1. アプリを開き、ホーム画面の「検知を開始」ボタンをタップします。</p>
+      <p>
+        2.
+        初回はマイクへのアクセス許可を求められますので、「許可」を選択してください。
+      </p>
+      <p>3. 「AI検知中」と表示されたら、周囲の音を自動で検知します。</p>
+      <p>4. 音を検知すると、画面にアラートが表示され、振動でお知らせします。</p>
+      <p>5. 「確認しました」ボタンでアラートを閉じられます。</p>
+
+      <h2>よくある質問</h2>
+
+      <div class="faq-item">
+        <h3>マイクの権限を許可しないと使えませんか？</h3>
+        <p>
+          はい。音を検知するためにマイクへのアクセスが必要です。iPhoneの「設定」→「MieruOto」→「マイク」からいつでも許可できます。
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>バッテリーの消費は大きいですか？</h3>
+        <p>
+          音声分析にはAppleの最適化された技術を使用していますが、長時間の連続使用ではバッテリー消費が増える場合があります。必要な時だけ検知をONにすることをお勧めします。
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>アプリを閉じても検知は続きますか？</h3>
+        <p>
+          ホーム画面に戻ると検知は一時停止します。アプリを再度開くと自動的に検知が再開されます。
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>振動しません</h3>
+        <p>
+          iPhoneの「設定」→「サウンドと触覚」→「触覚」が「常に再生」になっているか確認してください。また「設定」→「アクセシビリティ」→「タッチ」→「バイブレーション」がONになっているか確認してください。
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>音を検知しません</h3>
+        <p>
+          静かな環境で、音源をiPhoneのマイクに近づけてお試しください。設定画面で検知したい音のカテゴリがONになっているか、感度設定も確認してください。
+        </p>
+      </div>
+
+      <h2>動作環境</h2>
+      <p>iOS 17.0以降を搭載したiPhoneでご利用いただけます。</p>
+
+      <h2>お問い合わせ</h2>
+      <div class="contact-box">
+        <p>
+          ご質問・ご要望・不具合の報告は<br />X（旧Twitter）のDMまでお気軽にご連絡ください。
+        </p>
+        <p>
+          <a href="https://x.com/programmer817" target="_blank"
+            >@programmer817</a
+          >
+        </p>
+      </div>
+
+      <a href="index.html" class="nav-link">← プライバシーポリシー</a>
+
+      <p class="updated">最終更新日：2026年3月2日</p>
+    </div>
+  </body>
+</html>
